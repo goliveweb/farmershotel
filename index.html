@@ -1009,6 +1009,119 @@ html body .topbar{background:linear-gradient(90deg,rgba(3,22,10,.62),rgba(3,22,1
 html body #pageTitle,html body #pageSub{color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.8)!important}
 }
 </style>
+<style>
+/* Responsive sign-up (Bootstrap-style breakpoints: 768px, 992px) */
+html body #loginScreen{overflow-y:auto;align-items:flex-start;padding:16px}
+html body #loginScreen #loginCard{margin:auto;flex-shrink:0}
+html body #loginScreen #loginCard.wide{display:block!important;width:100%!important;max-width:520px!important;max-height:none!important;overflow:visible;padding:24px 20px!important;border-radius:24px!important}
+html body #loginScreen #loginCard.wide .login-logo{display:block;max-width:260px;margin:0 auto;transform:none}
+html body #loginScreen #loginCard.wide .login-logo-wrap{margin-bottom:12px}
+html body #loginScreen #loginCard.wide .login-divider{display:none}
+html body #loginScreen #loginCard.wide .signup-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:0 24px;align-items:start}
+html body #loginScreen #loginCard.wide .signup-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;min-width:0}
+html body #loginScreen #loginCard.wide .signup-fields .login-field{margin:0;min-width:0}
+html body #loginScreen #loginCard.wide .signup-fields .login-field:first-child,html body #loginScreen #loginCard.wide .signup-fields .login-field:last-child{grid-column:1/-1}
+html body #loginScreen #loginCard.wide .login-input-wrap select{min-width:0;text-overflow:ellipsis}
+html body #loginScreen #loginCard.wide .signup-side{margin-top:16px}
+html body #loginScreen #loginCard.wide .access-preview{grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));max-height:none;overflow:visible;margin:0;padding:0}
+html body #loginScreen #loginCard.wide .ap-row{min-width:0;padding:6px 10px;line-height:1.3}
+html body #loginScreen #loginCard.wide .login-btn{margin-top:16px}
+html body #loginScreen #loginCard.wide .login-foot{margin-top:16px}
+@media (min-width:768px){
+  html body #loginScreen #loginCard.wide{max-width:860px!important;padding:32px!important}
+  html body #loginScreen #loginCard.wide .signup-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html body #loginScreen #loginCard.wide .signup-side{margin-top:0}
+}
+@media (min-width:992px){
+  html body #loginScreen #loginCard.wide{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);column-gap:28px;align-content:center;max-width:1240px!important}
+  html body #loginScreen #loginCard.wide>*{grid-column:2;min-width:0}
+  html body #loginScreen #loginCard.wide>.login-logo-wrap{grid-column:1;grid-row:1/span 12;align-self:center;margin:0}
+}
+</style>
+<style>html body #loginCard #suLevelDesc{display:none}</style>
+<style>
+/* Rates & Packages cards: green and gold theme */
+@media screen{
+html body #view-rates .grid.g-3{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:22px;align-items:stretch}
+html body #view-rates .rate-card{display:flex;flex-direction:column;margin:0;overflow:hidden;border:1.5px solid #e8c13c!important;border-radius:20px!important;background:linear-gradient(180deg,#fff,#f5faef)!important;box-shadow:0 12px 28px rgba(4,35,14,.28)!important;transition:transform .2s,box-shadow .2s}
+html body #view-rates .rate-card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(4,35,14,.38),0 0 0 3px rgba(247,220,111,.55)!important}
+html body #view-rates .rate-card .card-b{flex:1;display:flex;flex-direction:column;padding:0 18px 18px}
+html body #view-rates .rate-card .card-b>div:first-child{margin:0 -18px;padding:14px 18px;min-height:70px;align-items:center!important;background:linear-gradient(135deg,#14662f,#073417);border-bottom:3px solid #e8c13c}
+html body #view-rates .rate-card h3{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.4);line-height:1.2}
+html body #view-rates .rate-card .card-b>div:first-child .btn{flex-shrink:0;background:linear-gradient(135deg,#f7dc6f,#d4a520)!important;color:#07300f!important;border:0!important;font-weight:700}
+html body #view-rates .rate-card .card-b>div:nth-child(2){margin-top:0!important;padding:12px 0;border-bottom:1px solid #dce8d5}
+html body #view-rates .rate-card .card-b>div:nth-child(2) span:first-child{color:#14562a!important;font-size:32px!important}
+html body #view-rates .rate-card p{color:#3f4f42!important}
+html body #view-rates .rate-card .rp-intro{margin:12px 0;font-size:13px;line-height:1.6}
+html body #view-rates .rate-card .rp-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+html body #view-rates .rate-card .rp-chips span{padding:4px 10px;border-radius:999px;background:#e9f4e4;border:1px solid #c9dfc0;color:#14562a;font-size:11.5px;font-weight:600}
+html body #view-rates .rate-card .rp-rooms{margin-top:auto;padding:9px 12px;border-radius:10px;background:#fff6d6;border:1px solid #ecd98d;color:#5c4500;font-size:12px;font-weight:700}
+}
+</style>
+<style>
+/* Booking form: faded abstract backdrop */
+@media screen{
+html body #modalCard:has(#bkRoomBanner){background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201000%20700%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20520C220%20420%20400%20650%20640%20560S900%20380%201000%20430V700H0Z%27%20fill%3D%27%231f7a2a%27%20fill-opacity%3D%27.20%27/%3E%3Cpath%20d%3D%27M0%20610C260%20520%20470%20720%20720%20620S920%20540%201000%20560V700H0Z%27%20fill%3D%27%231f7a2a%27%20fill-opacity%3D%27.24%27/%3E%3Cpath%20d%3D%27M1000%200V240C850%20300%20800%2090%20620%20110S420%2040%20380%200Z%27%20fill%3D%27%23d4a520%27%20fill-opacity%3D%27.24%27/%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23d4a520%27%3E%3Cpath%20d%3D%27M0%20500C220%20400%20400%20630%20640%20540S900%20360%201000%20410%27%20stroke-width%3D%272%27%20stroke-opacity%3D%27.45%27/%3E%3Cpath%20d%3D%27M0%20160C160%2040%20330%2090%20470%200%27%20stroke-width%3D%272%27%20stroke-opacity%3D%27.35%27/%3E%3Cpath%20d%3D%27M560%200C640%20150%20860%2090%201000%20210%27%20stroke-width%3D%271.5%27%20stroke-opacity%3D%27.4%27/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat,linear-gradient(160deg,#14662f,#0a3f1d 50%,#041f0d)!important;border:2px solid #e8c13c!important}
+html body #modalCard:has(#bkRoomBanner) .card-h{background:transparent!important;border-bottom:1px solid rgba(212,165,32,.5)}
+html body #modalCard:has(#bkRoomBanner) .card-h h3,html body #modalCard:has(#bkRoomBanner) .card-h .btn{color:#0b3d1e!important}
+html body #modalCard:has(#bkRoomBanner) .card-b{background:transparent!important}
+html body #modalCard:has(#bkRoomBanner) .card-b input:not([type=checkbox]),html body #modalCard:has(#bkRoomBanner) .card-b select,html body #modalCard:has(#bkRoomBanner) .card-b textarea{background-color:rgba(255,255,255,.88)!important}
+html body #modalCard:has(#bkRoomBanner) .card-b label,html body #modalCard:has(#bkRoomBanner) .card-b p{color:#10240f!important}
+}
+@media screen{
+html body #modalCard:has(#bkRoomBanner){--muted:#fff;--muted-2:#e3f1de;--ink:#fff;color:#fff}
+html body #modalCard:has(#bkRoomBanner) .card-h h3,html body #modalCard:has(#bkRoomBanner) .card-h .btn,html body #modalCard:has(#bkRoomBanner) .card-b label,html body #modalCard:has(#bkRoomBanner) .card-b p{color:#fff!important}
+html body #modalCard:has(#bkRoomBanner) .card-b input:not([type=checkbox]),html body #modalCard:has(#bkRoomBanner) .card-b select,html body #modalCard:has(#bkRoomBanner) .card-b textarea,html body #modalCard:has(#bkRoomBanner) .card-b option{color:#10240f!important}
+html body #modalCard:has(#bkRoomBanner) .charge-row,html body #modalCard:has(#bkRoomBanner) #depositMonitor,html body #modalCard:has(#bkRoomBanner) #grandTotalBox>*,html body #modalCard:has(#bkRoomBanner) .card-b>div[style*="margin-bottom:16px"]{background:rgba(255,255,255,.12)!important;border-color:rgba(247,220,111,.45)!important}
+html body #modalCard:has(#bkRoomBanner) #grandTotalBox *,html body #modalCard:has(#bkRoomBanner) #depositMonitor *{color:#fff!important}
+html body #modalCard:has(#bkRoomBanner) #bkRoomBanner *,html body #modalCard:has(#bkRoomBanner) .charge-subtotal b,html body #modalCard:has(#bkRoomBanner) #f_roomInfo b{color:#f7dc6f!important}
+html body #modalCard:has(#bkRoomBanner) .btn-ghost{background:#fff!important;color:#14562a!important}
+html body #modalCard:has(#bkRoomBanner) #bookGcashQrBox{--muted:#3f4f42;--muted-2:#56685a;--ink:#10240f}
+}
+</style>
+<style>
+/* Reports: green and gold theme */
+@media screen{
+html body #view-reports .card{overflow:hidden;border:1.5px solid #e8c13c!important;border-radius:20px!important;background:linear-gradient(180deg,#fff,#f4faf1)!important;box-shadow:0 14px 32px rgba(4,35,14,.30)!important}
+html body #view-reports .card-h{background:linear-gradient(135deg,#14662f,#073417)!important;border-bottom:3px solid #e8c13c!important;flex-wrap:wrap;gap:10px}
+html body #view-reports .card-h h3{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+html body #view-reports #prBody .stat{position:relative;overflow:hidden;padding:16px 16px 14px!important;border:1.5px solid #c9dfc0!important;border-top:5px solid #14662f!important;border-radius:16px!important;background:linear-gradient(160deg,#fff,#eef8ea)!important;box-shadow:0 8px 18px rgba(6,60,30,.18)!important;transition:transform .2s,box-shadow .2s}
+html body #view-reports #prBody .stat:hover{transform:translateY(-3px);box-shadow:0 14px 26px rgba(6,60,30,.28),0 0 0 3px #f7dc6f!important}
+html body #view-reports #prBody .stat-label{color:#3f5a45!important;font-weight:700}
+html body #view-reports #prBody .stat-val{color:#0b5e2c!important;font-size:30px!important;line-height:1.2;margin-top:4px}
+html body #view-reports #prBody .grid>.stat:nth-child(-n+4){border-color:#e8c13c!important;border-top-color:#d4a520!important;background:linear-gradient(160deg,#fff,#fff4cc)!important}
+html body #view-reports .btn-ghost{background:#fff!important;border:1px solid #c9dfc0!important;color:#14562a!important;font-weight:700}
+html body #view-reports .btn-gold{background:linear-gradient(135deg,#f7dc6f,#d4a520)!important;border:1px solid #b88d17!important;color:#07300f!important;font-weight:800}
+html body #view-reports input[type=date],html body #view-reports input[type=month]{background:#fff!important;border:1px solid #e8c13c;border-radius:10px;padding:7px 10px;color:#0b3d1e}
+}
+</style>
+<style>
+/* Night Audit: green and gold theme */
+@media screen{
+html body #view-nightaudit .card{overflow:hidden;border:1.5px solid #e8c13c!important;border-radius:20px!important;background:linear-gradient(180deg,#fff,#f4faf1)!important;box-shadow:0 14px 32px rgba(4,35,14,.30)!important}
+html body #view-nightaudit .card-h{background:linear-gradient(135deg,#14662f,#073417)!important;border-bottom:3px solid #e8c13c!important}
+html body #view-nightaudit .card-h h3,html body #view-nightaudit .card-h span{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+html body #view-nightaudit #naHotelSummary .stat,html body #view-nightaudit #naRevenueSummary .stat{padding:16px!important;border:1.5px solid #c9dfc0!important;border-top:5px solid #14662f!important;border-radius:16px!important;background:linear-gradient(160deg,#fff,#eef8ea)!important;box-shadow:0 8px 18px rgba(6,60,30,.18)!important;transition:transform .2s,box-shadow .2s}
+html body #view-nightaudit #naRevenueSummary .stat{border-color:#e8c13c!important;border-top-color:#d4a520!important;background:linear-gradient(160deg,#fff,#fff4cc)!important}
+html body #view-nightaudit .stat:hover{transform:translateY(-3px);box-shadow:0 14px 26px rgba(6,60,30,.28),0 0 0 3px #f7dc6f!important}
+html body #view-nightaudit .stat-label{color:#3f5a45!important;font-weight:700}
+html body #view-nightaudit .stat-val{color:#0b5e2c!important;line-height:1.2;margin-top:4px}
+html body #view-nightaudit #naAuditorName{width:100%;background:#fff;border:1.5px solid #e8c13c;border-radius:10px;padding:9px 12px;color:#0b3d1e;font:600 13.5px Manrope,sans-serif}
+html body #view-nightaudit #naCloseBtn{background:linear-gradient(135deg,#f7dc6f,#d4a520)!important;border:1px solid #b88d17!important;color:#07300f!important;font-weight:800}
+html body #view-nightaudit .day-status-banner{border-radius:18px!important;box-shadow:0 12px 26px rgba(4,35,14,.3)!important}
+html body #view-nightaudit .day-status-banner.blocked{background:linear-gradient(135deg,#fff,#fde8e4)!important;border:2px solid #c0392b!important}
+html body #view-nightaudit .day-status-banner.ready{background:linear-gradient(135deg,#fff,#e3f6e6)!important;border:2px solid #178a4c!important}
+html body #view-nightaudit .day-status-banner .dsb-title{text-shadow:none!important}
+html body #view-nightaudit .day-status-banner.blocked .dsb-title{color:#a31f14!important}
+html body #view-nightaudit .day-status-banner.ready .dsb-title{color:#0b5e2c!important}
+html body #view-nightaudit .day-status-banner .dsb-sub{color:#2f3d32!important;font-weight:600}
+}
+</style>
+<style>
+html body #modalCard:has(#bkRoomBanner) #f_addrList,html body #modalCard:has(#bkRoomBanner) #f_addrList .addr-opt{color:#000!important;text-shadow:none!important}
+</style>
+<style>/* Booking form: Deposit / Financial Monitor removed from view (kept for calculations) */
+#modalCard .field:has(>#depositMonitor){display:none!important}</style>
 </head>
 <body>
 
@@ -1193,6 +1306,9 @@ html body #pageTitle,html body #pageSub{color:#fff!important;text-shadow:0 1px 4
               <div><b id="userNameDd">Manager</b><small id="userBizDd">Farmers Garden Hotel</small></div>
             </div>
             <div class="profile-dropdown-item" onclick="openEditProfile()"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>Edit Profile Settings</div>
+            <div class="profile-dropdown-item" onclick="document.getElementById('avatarFile').click()"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>Upload profile picture</div>
+            <div class="profile-dropdown-item" id="avatarRemove" hidden onclick="setProfilePhoto('')"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Remove picture</div>
+            <input type="file" id="avatarFile" accept="image/*" hidden onchange="uploadProfilePhoto(this)">
             <div class="profile-dropdown-item danger" onclick="logoutUser()"><svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Logout</div>
           </div>
         </div>
@@ -2035,6 +2151,44 @@ document.addEventListener('click',(e)=>{
   if(pm && pm.classList.contains('open') && !pm.contains(e.target))closeProfileMenu();
 });
 document.addEventListener('keydown',(e)=>{if(e.key==='Escape')closeProfileMenu()});
+/* Profile picture: saved on the signed-in user's own account */
+function myAccount(){return currentAccount&&(DB.accounts||[]).find(a=>a.id===currentAccount.id)}
+function paintAvatar(){
+  const photo=(myAccount()||{}).photo||'';
+  ['avatar','avatarDd'].forEach(id=>{
+    const el=document.getElementById(id);if(!el)return;
+    el.style.flexShrink='0';
+    el.style.background=photo?`url("${photo}") center/cover`:'';
+    if(photo)el.textContent='';
+    else el.textContent=(whoName()||'H')[0].toUpperCase();
+  });
+  const rm=document.getElementById('avatarRemove');
+  if(rm){rm.hidden=!photo;rm.style.display=photo?'':'none'}
+}
+async function setProfilePhoto(data){
+  const acc=myAccount();if(!acc){toast('Sign in first');return}
+  const before=acc.photo||'';
+  acc.photo=data;
+  try{await save();toast(data?'Profile picture updated':'Profile picture removed')}
+  catch(e){acc.photo=before;toast('Could not save the picture')}
+  paintAvatar();
+}
+/* Crops to a centered square and shrinks, so it takes little storage */
+function uploadProfilePhoto(input){
+  const file=input.files&&input.files[0];input.value='';
+  if(!file)return;
+  const url=URL.createObjectURL(file),img=new Image();
+  img.onload=()=>{
+    const c=document.createElement('canvas'),side=Math.min(img.width,img.height);
+    c.width=c.height=192;
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,192,192);
+    x.drawImage(img,(img.width-side)/2,(img.height-side)/2,side,side,0,0,192,192);
+    URL.revokeObjectURL(url);
+    setProfilePhoto(c.toDataURL('image/jpeg',.85));
+  };
+  img.onerror=()=>{URL.revokeObjectURL(url);toast('Please choose an image file (JPG or PNG)')};
+  img.src=url;
+}
 function openEditProfile(){
   closeProfileMenu();
   go('settings');
@@ -2095,6 +2249,7 @@ function render(){
   document.getElementById('userNameDd').textContent=whoName();
   document.getElementById('userBizDd').textContent=(roleLabel()?roleLabel()+' · ':'')+(DB.activeProp||DB.settings.biz);
   document.getElementById('avatarDd').textContent=(whoName()||'H')[0].toUpperCase();
+  paintAvatar();
   showOnDuty();
   renderPropSelect();renderDashboard();renderTimeline();renderBookings();renderRatesPackagesView();renderHousekeeping();renderPayments();renderPosView();renderGuests();renderCheckedOut();renderApprovalBell();renderReservations();renderReceipts();renderFolioView();renderEventsView();renderReports();renderNightAudit();renderProductsView();renderSettings();
 }
@@ -2364,6 +2519,16 @@ function delRatePlan(id){
   DB.ratePlansByProp[DB.activeProp]=ratePlanList().filter(x=>x.id!==id);
   save();render();closeModal();toast('Rate plan deleted')
 }
+/* Splits "intro · feature · … · Rooms 1, 2" into text, chips and a footer */
+function ratePlanDetails(d){
+  if(!d)return '';
+  const parts=d.split(' · ').map(x=>x.trim()).filter(Boolean);
+  const intro=parts.shift()||'';
+  const rooms=parts.length&&/^Rooms? /.test(parts[parts.length-1])?parts.pop():'';
+  return `<p class="rp-intro">${esc(intro)}</p>`
+    +(parts.length?`<div class="rp-chips">${parts.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'')
+    +(rooms?`<div class="rp-rooms">${esc(rooms)}</div>`:'');
+}
 function renderRatePlans(){
   const grid=document.getElementById('ratePlansGrid');if(!grid)return;
   const plans=ratePlanList();
@@ -2374,7 +2539,7 @@ function renderRatePlans(){
         <button class="btn btn-sm btn-ghost" onclick="openRatePlanModal('${p.id}')">Edit</button>
       </div>
       <div style="margin-top:8px"><span style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--gold-bright)">${money(p.price)}</span> <span style="color:var(--muted-2);font-size:12.5px">/ ${esc(p.unit||'per night')}</span></div>
-      ${p.description?`<p style="margin-top:10px;color:var(--muted);font-size:13px;line-height:1.6">${esc(p.description)}</p>`:''}
+      ${ratePlanDetails(p.description)}
     </div></div>`).join('');
 }
 
@@ -5052,7 +5217,7 @@ function openBookingModal(id,prefRoom,prefCheckin){
   // charges back out of the old total (for bookings saved before this).
   const baseTotal=id?(b.roomTotal!=null?b.roomTotal:Math.max(0,Number(b.total||0)-chargesSum)):(b.total||'');
   const discTypeSel=b.discountType||((Number(b.discount)||0)>0?'other':'none');
-  const metaBar=id?`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:16px;padding:12px 14px;border-radius:12px;background:rgba(247,250,243,.35);border:1px solid var(--line-soft)">
+  const metaBar=id?`<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:16px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.92);border:1px solid var(--line-soft)">
     <div style="font-size:12px;color:var(--muted-2);line-height:1.7">
       <div>Booking Timestamp: <b style="color:var(--ink)">${b.createdAt?fmtDateTime(b.createdAt):'—'}</b> <span style="color:var(--muted-2)">(auto-recorded)</span></div>
       ${b.actualCheckin?`<div>Checked in: <b style="color:var(--green)">${fmtDateTime(b.actualCheckin)}</b></div>`:''}
@@ -5067,12 +5232,9 @@ function openBookingModal(id,prefRoom,prefCheckin){
   </div>`:'';
   bookPhoto=b.photo||'';
   openModal(id?'Edit Booking':(prefRoom?'New Booking — Room '+esc(prefRoom):'New Booking'),`
-    <div id="bkRoomBanner" style="text-align:left;margin:-6px 0 8px;padding:0"></div>
-    ${metaBar}
-    <div class="bk-cols"><div class="bk-col">
-    <div class="row-2">${field('Guest Name','f_guest',b.guest,'text','e.g. Maria Santos')}${roomFieldHtml(b.room||prefRoom||'')}</div>
-    <div class="row-2">${field('Phone Number','f_phone',b.phone,'text','e.g. 0917 123 4567')}${addressFieldHtml(b.address)}</div>
-    <div class="field"><label>Guest Photo</label>
+    <div style="display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;gap:28px;margin-bottom:14px">
+    <div id="bkRoomBanner" style="text-align:left;margin:-6px 0 0;padding:0"></div>
+    <div class="field bk-photo" style="margin:0"><label>Guest Photo</label>
       <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
         <div id="bkPhotoPreview" style="width:96px;height:96px;border-radius:16px;overflow:hidden;background:rgba(247,250,243,.6);border:1px dashed var(--line);display:grid;place-items:center;font-size:30px;flex:none"></div>
         <div style="display:flex;flex-direction:column;gap:6px">
@@ -5080,6 +5242,11 @@ function openBookingModal(id,prefRoom,prefCheckin){
           <button type="button" class="btn btn-sm btn-ghost" id="bkPhotoRemove" onclick="setBookPhoto('')">Remove</button>
         </div>
       </div></div>
+    </div>
+    ${metaBar}
+    <div class="bk-cols"><div class="bk-col">
+    <div class="row-2">${field('Guest Name','f_guest',b.guest,'text','e.g. Maria Santos')}${roomFieldHtml(b.room||prefRoom||'')}</div>
+    <div class="row-2">${field('Phone Number','f_phone',b.phone,'text','e.g. 0917 123 4567')}${addressFieldHtml(b.address)}</div>
     <div class="row-2">
       <div class="field"><label>Transaction Type</label><select id="f_guesttype"><option value="private" ${(!b.guestType||b.guestType==='private')?'selected':''}>Private</option><option value="government" ${b.guestType==='government'?'selected':''}>Government</option></select></div>
       ${field('Group / Organization Name (optional)','f_group',b.groupName,'text','e.g. DSWD Region IV, ABC Corp.')}
@@ -5096,6 +5263,7 @@ function openBookingModal(id,prefRoom,prefCheckin){
       <div></div>
     </div>
     <div class="field"><label>Remarks / Notes (optional)</label><textarea id="f_remarks" rows="2" placeholder="Special requests, allergies, internal notes for front desk…">${esc(b.remarks||'')}</textarea></div>
+    <div class="field"><label>Payment Method</label><div id="bookMethodPicker"></div><div id="bookGcashQrBox"></div></div>
     </div><div class="bk-col">
     <div class="row-2"><div class="field"><label>Room Total 🔒</label><input id="f_total" value="${esc(commaFmt(baseTotal))}" type="text" readonly tabindex="-1" placeholder="Auto-computed" style="opacity:.85;cursor:not-allowed;font-weight:700" title="Room total is computed automatically from the room rate and number of nights and cannot be edited"><div style="margin-top:6px;font-size:11px;color:var(--muted-2)">Auto-computed from room rate × nights</div></div>${moneyField('Amount Paid','f_paid',b.paid,'0')}</div>
     <div class="field"><label>Extra Charges (breakfast, extra bed, late checkout, etc.)</label>${chargeRowsHtml(b.charges)}</div>
@@ -5111,7 +5279,6 @@ function openBookingModal(id,prefRoom,prefCheckin){
     <div class="row-2" id="discIdRow">${field('PWD / Senior Citizen ID No.','f_discId',b.discountId,'text','Required for PWD / Senior')}${field('Discount Authorized By (manager)','f_discountAuth',b.discountAuth,'text','Required for manual discounts')}</div>
     <p id="discNote" style="margin:-10px 0 14px;font-size:11px;color:var(--muted-2)"></p>
     <div class="field" id="grandTotalBox"></div>
-    <div class="field"><label>Payment Method</label><div id="bookMethodPicker"></div><div id="bookGcashQrBox"></div></div>
     <div class="field"><label>💰 Deposit / Financial Monitor</label><div id="depositMonitor" style="padding:12px 14px;border-radius:12px;background:rgba(247,250,243,.35);border:1px solid var(--line-soft);font-size:12.5px"></div></div>
     </div></div>
     <div class="modal-foot"><button class="btn btn-ghost" onclick="closeModal()">Cancel</button><button class="btn btn-gold" onclick="saveBooking()">Save Booking</button></div>`);
